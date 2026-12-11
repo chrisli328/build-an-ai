@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#171b24">
+<title>Build an AI</title>
+<meta name="description" content="Buy the parts, unbox them, build the rack by hand, and grow your own AI from a garage to a data hall.">
+<meta property="og:title" content="Build an AI">
+<meta property="og:description" content="Buy the parts, unbox them, build the rack by hand, and grow your own AI from a garage to a data hall.">
+<meta property="og:image" content="https://chrisli328.github.io/build-an-ai/share-wide.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://chrisli328.github.io/build-an-ai/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/webp" href="assets/favicon.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="desk"></div>
+<nav id="tabs"></nav>
+<main id="app">
+  <canvas id="stage"></canvas>
+  <div id="alarm"></div>
+
+  <header id="hud">
+    <div id="card"><div class="shine"></div><div id="cash"></div><div id="rate"></div><div id="clock"></div></div>
+    <div class="pill" id="lvl"><img src="assets/i_star.webp" alt=""><b></b><i></i></div>
+    <button class="pill" id="crate"><img src="assets/iso/ic_crate.webp" alt="Storage"><b></b></button>
+    <div id="gauges">
+      <button data-lens="space"><img src="assets/iso/ic_tile.webp" alt=""><span>TILES FREE</span><b></b><i></i></button>
+      <button data-lens="slots"><img src="assets/i_gpu.webp" alt=""><span>SLOTS FREE</span><b></b><i></i></button>
+      <button data-lens="power"><img src="assets/i_bolt_s.webp" alt=""><span>POWER kW</span><b></b><i></i></button>
+      <button data-lens="heat"><img src="assets/iso/ic_heat.webp" alt=""><span>HOTTEST</span><b></b><i></i></button>
+    </div>
+    <div id="note"></div>
+    <div id="banner"></div>
+  </header>
+
+  <button id="van"><img src="assets/i_van.webp" alt="Delivery"><b></b></button>
+  <button id="night"><span class="moon"></span><b>SLEEP</b></button>
+  <button id="goal"></button>
+
+  <nav id="nav">
+    <button data-act="parts"><img src="assets/b_parts.webp" alt="PARTS"><u></u></button>
+    <button data-act="test"><img src="assets/b_test.webp" alt="TEST"><u></u></button>
+    <button data-act="build" class="big"><img src="assets/b_build.webp" alt="BUILD"><u></u></button>
+    <button data-act="move"><img src="assets/b_move.webp" alt="MOVE"><u></u></button>
+    <button data-act="rank"><img src="assets/b_rank.webp" alt="RANK"><u></u></button>
+  </nav>
+
+  <div id="flow"></div>
+  <button id="back"><img src="assets/i_back.webp" alt="Back"></button>
+  <div id="checks"></div>
+  <button id="skip" class="fat blue"></button>
+  <div id="bar"><span></span></div>
+
+  <section id="make"></section>
+  <section id="rackv"></section>
+  <section id="sheet"></section>
+  <section id="ask"></section>
+  <div id="choice"></div>
+  <div id="page"></div>
+  <div id="shop"></div>
+  <div id="modal"></div>
+  <div id="hint"></div>
+  <canvas id="fx"></canvas>
+  <div id="toast"></div>
+  <div id="fade"></div>
+  <div id="wait"><img src="assets/b_build.webp" alt=""><h1>BUILD AN AI</h1><div><i></i></div></div>
+</main>
+<script src="js/util.js"></script>
+<script src="js/data.js"></script>
+<script src="js/sfx.js"></script>
+<script src="js/puppet.js"></script>
+<script src="js/sim.js"></script>
+<script src="js/iso.js"></script>
+<script src="js/rackview.js"></script>
+<script src="js/build.js"></script>
+<script src="js/hands.js"></script>
+<script src="js/shop.js"></script>
+<script src="js/tests.js"></script>
+<script src="js/game.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>
